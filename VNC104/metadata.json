@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: VNC 104",
+  "description": "A visually striking, liquid-glass themed space-travel landing page with seamless, crossfading background looping videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
